@@ -7,10 +7,10 @@ $EM_CONF[$_EXTKEY] = [
     'author' => 'Robert Schleiermacher',
     'author_email' => 'robert.schleiermacher@gmail.com',
     'state' => 'stable',
-    'version' => '2.5.0',
+    'version' => '2.5.1',
     'constraints' => [
         'depends' => [
-            'typo3' => '14.3.7-14.99.99',
+            'typo3' => '14.3.12-14.99.99',
             'php' => '8.2.0-8.4.99',
         ],
         'conflicts' => [],

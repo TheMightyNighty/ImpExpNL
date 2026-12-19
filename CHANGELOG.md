@@ -2,6 +2,22 @@
 
 ## Unveröffentlicht
 
+## 2.5.1 — Sicherheits-Mindestversion TYPO3 14.3.12 (2026-11-29)
+
+**Kein Schema-Update nötig.** Keine Codeänderung an der Extension. Abgesichert
+mit `composer ci`, der Functional-Suite (SQLite + MariaDB) und dem
+Real-World-E2E über zwei Instanzen, jeweils gegen TYPO3 14.3.12.
+
+### Sicherheit
+- **Mindestversion TYPO3 14.3.12:** `typo3/cms-core` jetzt `^14.3.12`
+  (`ext_emconf.php`: `14.3.12-14.99.99`). Damit lässt sich die Extension nicht
+  mehr neben einem Core installieren, der von TYPO3-CORE-SA-2026-025 bis
+  -033 betroffen ist (u. a. Path Traversal im Import/Export-Modul, fehlende
+  Authentifizierung im Installer, fehlende Autorisierung bei Online-Medien,
+  Open Redirect, Information Disclosure in Bildverarbeitung und File-Dump;
+  alle behoben in 14.3.12). Betreiber auf älteren 14.x-Ständen müssen vor dem
+  Update den Core aktualisieren.
+
 ## 2.5.0 — Transfer-Nachweis & Sicherheits-Mindestversion (2026-10-28)
 
 **Kein Schema-Update nötig.** Abgesichert mit der Functional-Suite (SQLite +
